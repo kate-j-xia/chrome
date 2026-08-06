@@ -4,26 +4,26 @@
   "name": "base",
   "theme": {
     "colors": {
-      "frame": [20, 17, 17],
-      "frame_inactive": [20, 17, 17],
-      "background_tab_inactive": [20, 17, 17],
-      "ntp_background": [20, 17, 17],
-      "tab_text": [255, 194, 212],
-      "tab_background_text": [255, 143, 175],
+      "frame": [13, 11, 11],
+      "frame_inactive": [13, 11, 11],
+      "background_tab_inactive": [13, 11, 11],
+      "ntp_background": [13, 11, 11],
+      "tab_text": [255, 204, 219],
+      "tab_background_text": [255, 115, 169],
       "bookmark_text": [255, 179, 201],
       "ntp_text": [255, 179, 201],
       "ntp_link": [255, 179, 201],
       "ntp_header": [255, 179, 201],
-      "toolbar": [20, 17, 17],
+      "toolbar": [25, 23, 25],
       "toolbar_text": [255, 179, 201],
       "button_background": [0, 0, 0, 0],
-      "omnibox_background": [20, 17, 17],
+      "omnibox_background": [28, 27, 27],
       "omnibox_text": [255, 179, 201],
       "toolbar_button_icon": [255, 179, 201]
     },
     "tints": {},
     "properties": {
-      "ntp_background_alignment": "left bottom",
+      "ntp_background_alignment": "center",
       "ntp_background_repeat": "no-repeat"
     }
   }
